@@ -1,4 +1,4 @@
-# Windows 11 — Firewall & Microsoft Store Failure
+# Windows 11 - Firewall & Microsoft Store Failure
 **Date:** 2025  
 **System:** Windows 11 (24H2 -> upgraded to 25H2)  
 **Resolution:** Full clean OS reinstall via bootable USB  
@@ -23,9 +23,9 @@ by performing a full clean OS reinstall via bootable USB.
 ---
 
 ## Initial Symptoms
+- Attempted to reinstall Minecraft launcher via Microsoft Store
 - Microsoft Store opened but was completely blank - unable to log in
 - After multiple reboots, Store stopped opening entirely
-- Trigger: Attempted to reinstall Minecraft launcher via Microsoft Store
 
 ---
 
