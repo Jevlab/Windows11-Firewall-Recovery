@@ -1,8 +1,7 @@
 # Windows 11 Firewall & Microsoft Store Recovery
 
-**Category:** Windows OS / Networking / System Recovery  
-**Difficulty:** Intermediate  
-**Outcome:** Resolved via full clean OS reinstall using bootable USB  
+**Category:** Windows OS / Networking / System Recovery
+**Outcome:** Resolved via full clean OS reinstall using a bootable USB
 **Status:** Complete
 
 ## Summary
@@ -14,8 +13,9 @@ reinstall via bootable USB.
 
 ## Tools Used
 PowerShell, SFC, DISM, services.msc, winver, Windows ISO, Media Creation Tool,
-Bootable USB, Google Drive, Microsoft Support
+Bootable USB, Google Drive, Microsoft IT Support
 
 ## Documentation
 Full troubleshooting timeline, root cause analysis, and key learnings:  
 [View Full Documentation](docs/troubleshooting-timeline.md)
+
